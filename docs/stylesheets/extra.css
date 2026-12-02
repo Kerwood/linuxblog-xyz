@@ -129,6 +129,12 @@
   display: none;
 }
 
+/* No underline on links in the content. The modern theme underlines every
+   link (.md-typeset a); the link colour is enough to tell them apart. */
+.md-typeset a {
+  text-decoration: none;
+}
+
 /* Post titles in the listings use the text colour instead of the link colour,
    turning blue on hover. */
 .md-post--excerpt h2 a {
@@ -277,10 +283,11 @@
   display: none;
 }
 
-/* Compact lists: no extra gap between items or around nested lists. */
+/* Compact lists: a small gap between items (the theme default is .5em), and
+   none around nested lists. */
 .md-typeset ol li,
 .md-typeset ul li {
-  margin-bottom: 0;
+  margin-bottom: 0.3em;
 }
 
 .md-typeset ol li ol,
