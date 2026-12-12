@@ -14,6 +14,7 @@ links:
 tags:
   - "kubernetes"
   - "proxmox"
+  - "talos"
 ---
 
 In this post, I’ll take the Talos cluster from the previous post and move its Kubernetes API endpoint from the IP of the control plane node to a virtual IP, using the built-in Layer 2 VIP in Talos. The cluster keeps running during the change.

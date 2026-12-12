@@ -104,7 +104,7 @@ archive_toc = true
 tags_allowed = [
   "azure", "digitalocean", "docker", "docker-compose", "github", "google",
   "keycloak", "kubernetes", "linux", "monitoring", "networking", "proxmox",
-  "sso", "terraform", "tls", "tools", "traefik", "vmware",
+  "sso", "talos", "terraform", "tls", "tools", "traefik", "vmware",
 ]
 
 [project.plugins.glightbox]

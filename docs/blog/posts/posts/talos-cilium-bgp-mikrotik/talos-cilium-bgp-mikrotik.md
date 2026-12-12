@@ -13,6 +13,7 @@ tags:
   - "kubernetes"
   - "networking"
   - "proxmox"
+  - "talos"
 ---
 
 In this post, I’ll build a Talos Linux Kubernetes cluster on Proxmox with Cilium as the CNI, and use BGP to announce LoadBalancer Services to a MikroTik router. The router learns a route to every Service IP through each of the workers, and spreads the traffic across them with ECMP. On top of that, the Cilium Gateway routes host names to applications behind a single IP.

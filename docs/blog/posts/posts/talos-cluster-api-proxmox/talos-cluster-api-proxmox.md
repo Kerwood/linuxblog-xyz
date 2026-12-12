@@ -14,6 +14,7 @@ links:
 tags:
   - "kubernetes"
   - "proxmox"
+  - "talos"
 ---
 
 In this post, I’ll use Cluster API to create Talos Linux Kubernetes clusters on Proxmox VE, so that a cluster is built from a few Kubernetes resources instead of by hand. Cluster API runs in a small Talos management cluster and talks to the Proxmox API. It clones the VMs, hands out the IPs, generates the Talos configs and bootstraps the cluster. Scaling, upgrading and deleting a cluster is then a matter of changing those resources.

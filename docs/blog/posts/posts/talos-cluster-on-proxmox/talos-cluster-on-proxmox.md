@@ -14,6 +14,7 @@ links:
 tags:
   - "kubernetes"
   - "proxmox"
+  - "talos"
 ---
 
 In this post, I’ll walk through creating a small Talos Linux Kubernetes cluster on Proxmox VE, with one control plane and two workers. No Cilium, no Cluster API, just three VMs, `talosctl` and the defaults Talos ships with.
